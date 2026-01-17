@@ -9,7 +9,7 @@ def holidays(request):
         return JsonResponse({"error": "you forgot the key"}, status = 500)
 
     country = request.GET.get("country", "US")                        
-    year = request.GET.get("year", "2026")
+    year = request.GET.get("year", "1983")
     holiday_type = request.GET.get("type", "national")
 
     endpoint = "https://calendarific.com/api/v2/holidays"
